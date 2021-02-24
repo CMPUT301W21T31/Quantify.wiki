@@ -1,1 +1,0 @@
-All the user stories rationale posted on e-class
