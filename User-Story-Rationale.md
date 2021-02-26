@@ -1,31 +1,31 @@
 ## **Experiment**
 
 **US 01.01.01**
-As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
+As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. So that users can see details of the experiment.
 
-US 01.02.01
-As an owner, I want to unpublish an experiment.
+**US 01.02.01**
+As an owner, I want to unpublish an experiment. So that the owner can delete the unwanted experiment.
 
-US 01.03.01
-As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
+**US 01.03.01**
+As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added. So that the owner can close the finished experiment but still see the result.
 
-US 01.04.01
-As an owner or experimenter, I want to subscribe to an experiment to participate in it.
+**US 01.04.01**
+As an owner or experimenter, I want to subscribe to an experiment to participate in it. So that users can choose and participate in experiments as they want, and users can keep a record of experiments that they participate in.
 
-US 01.05.01
-As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
+**US 01.05.01**
+As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. So that the experimenter can collect trial data and upload the result to the experiment. 
 
-US 01.08.01
-As an owner, I want to ignore certain experimenters results.
+**US 01.06.01**
+As an owner or experimenter, I want to see histograms of the results of trials. So that users can understand the results more intuitively.
 
-US 01.09.01
-As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.
+**US 01.07.01**
+As an owner or experimenter, I want to see plots of the results of trials over time. So that users can understand the 
 
-US 01.06.01
-As an owner or experimenter, I want to see histograms of the results of trials.
+**US 01.08.01**
+As an owner, I want to ignore certain experimenters' results. So that the owner can exclude unwanted trial results for certain experiments.
 
-US 01.07.01
-As an owner or experimenter, I want to see plots of the results of trials over time.
+**US 01.09.01**
+As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials. So that users can understand the results in a more statistical view.
 
 
 ## **Questions**
