@@ -30,26 +30,26 @@ As an owner or experimenter, I want to observe statistics (quartiles, median, me
 
 ## **Questions**
 
-US 02.01.01
-As an experimenter, I want to ask a question about an experiment. So that the experimenter can 
+**US 02.01.01**
+As an experimenter, I want to ask a question about an experiment. So that the experimenter can ask for more information about an experiment.
 
-US 02.02.01
-As an experimenter or owner, I want to ask to reply to questions about an experiment.
+**US 02.02.01**
+As an experimenter or owner, I want to ask to reply to questions about an experiment. So that users can reply to a question that is asked.
 
-US 02.03.01
-As an experimenter or owner, I want to browse questions and replies about an experiment.
+**US 02.03.01**
+As an experimenter or owner, I want to browse questions and replies about an experiment. So that users can see if a question is already been asked or if a reply is already been given.
 
 
 ## **QR Codes**
 
-US 03.01.01
-As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).
+**US 03.01.01**
+As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to). So that the experimenter can share the result of a specific experiment and trial result through QR codes.
 
-US 03.02.01
-As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.
+**US 03.02.01**
+As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to. So that the experimenter can easily record trial data by scanning QR codes.
 
-US 03.03.01
-As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial.
+**US 03.03.01**
+As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial. So that the experimenter can record special experiment result easily by registering bar code.
 
 
 ## **User profile**
