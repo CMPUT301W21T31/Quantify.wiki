@@ -19,19 +19,19 @@ As an experimenter, I want to be able to execute trials for an experiment and up
 As an owner or experimenter, I want to see histograms of the results of trials. So that users can understand the results more intuitively.
 
 **US 01.07.01**
-As an owner or experimenter, I want to see plots of the results of trials over time. So that users can understand the 
+As an owner or experimenter, I want to see plots of the results of trials over time. So that users can see the trends of the result over time. 
 
 **US 01.08.01**
 As an owner, I want to ignore certain experimenters' results. So that the owner can exclude unwanted trial results for certain experiments.
 
 **US 01.09.01**
-As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials. So that users can understand the results in a more statistical view.
+As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials. So that users can understand the results in a more statistical view.
 
 
 ## **Questions**
 
 US 02.01.01
-As an experimenter, I want to ask a question about an experiment.
+As an experimenter, I want to ask a question about an experiment. So that the experimenter can 
 
 US 02.02.01
 As an experimenter or owner, I want to ask to reply to questions about an experiment.
