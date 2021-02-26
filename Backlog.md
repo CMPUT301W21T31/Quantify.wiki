@@ -1,1 +1,1 @@
-https://github.com/CMPUT301W21T31/Quantify/blob/main/doc/Backlog.png
+![](https://github.com/CMPUT301W21T31/Quantify/blob/main/doc/Backlog.png)
