@@ -1,4 +1,4 @@
-### **Experiment**
+## **Experiment**
 
 US 01.01.01
 As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
@@ -28,7 +28,7 @@ US 01.07.01
 As an owner or experimenter, I want to see plots of the results of trials over time.
 
 
-# **Questions**
+## **Questions**
 
 US 02.01.01
 As an experimenter, I want to ask a question about an experiment.
@@ -40,7 +40,7 @@ US 02.03.01
 As an experimenter or owner, I want to browse questions and replies about an experiment.
 
 
-# **QR Codes**
+## **QR Codes**
 
 US 03.01.01
 As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).
@@ -52,7 +52,7 @@ US 03.03.01
 As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial.
 
 
-# **User profile**
+## **User profile**
 
 US 04.01.01
 As an owner or experimenter, I want a profile with a unique username and my contact information.
@@ -64,7 +64,7 @@ US 04.03.01
 As an owner or experimenter, I want to retrieve and show the profile of a presented username.
 
 
-# **Searching**
+## **Searching**
 
 US 05.01.01
 As an experimenter, I want to specify a keyword and search for all experiments that are available.
@@ -74,7 +74,7 @@ As an experimenter, I want search results to show each experiment with its descr
 
 
 
-Location
+## **Location**
 
 US 06.01.01
 As an owner, I want to specify a Geo-location is required or not for trials.
