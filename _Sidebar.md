@@ -1,0 +1,1 @@
+* [Home](https://github.com/CMPUT301W21T31/Quantify/wiki)
