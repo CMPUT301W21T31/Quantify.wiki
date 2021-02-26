@@ -1,0 +1,1 @@
+The UML Diagram is located here: [UML Diagram](https://github.com/CMPUT301W21T31/Quantify/blob/main/doc/projectUML.pdf)
