@@ -1,7 +1,6 @@
-## **Release Planning: Project 3（Due 03.19.2021) - Updated 03.16.2021 (Below)**
+## ***Release Planning: Project 3（Due 03.19.2021) - Updated 03.16.2021 (Below)***
 
-*Code: Experiment*
-argho, nahin, zshi6
+**Code: Experiment: ** argho, nahin, zshi6
 
 *Code: Questions*
 ferdousa
