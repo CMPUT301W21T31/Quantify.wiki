@@ -6,15 +6,26 @@
 - CCID: zshi6
 
 *Code: Questions*
+- CCID: ferdousa
 
 *Code: User profile*
+- CCID: mim
+- CCID: yiheng5
 
 *Code: Searching*
+- CCID: yiheng5
 
 *UML Modification*
+- CCID: zshi6
+- CCID: ferdousa
 
 *UI Design and Implementation*
+- CCID: mim
+- CCID: yiheng5
 
 *Database and Testing*
+- CCID: nahin
+- CCID: argho
+
 
 
