@@ -1,31 +1,25 @@
 ## **Release Planning: Project 3（Due 03.19.2021) - Updated 03.16.2021 (Below)**
 
 *Code: Experiment*
-- CCID: argho
-- CCID: nahin
-- CCID: zshi6
+argho, nahin, zshi6
 
 *Code: Questions*
-- CCID: ferdousa
+ferdousa
 
 *Code: User profile*
-- CCID: mim
-- CCID: yiheng5
+mim, yiheng5
 
 *Code: Searching*
-- CCID: yiheng5
+yiheng5
 
 *UML Modification*
-- CCID: zshi6
-- CCID: ferdousa
+zshi6, ferdousa
 
 *UI Design and Implementation*
-- CCID: mim
-- CCID: yiheng5
+mim, yiheng5
 
 *Database and Testing*
-- CCID: nahin
-- CCID: argho
+nahin, argho
 
 
 
