@@ -57,10 +57,10 @@ As an experimenter, I want to be able to register an arbitrary bar code (such as
 **US 04.01.01**
 As an owner or experimenter, I want a profile with a unique username and my contact information. So that each owner/experimenter have a unique username and contact information.
 
-US 04.02.01
+**US 04.02.01**
 As an owner or experimenter, I want to edit the contact information in my profile. So that the owner/experimenter can change their contact information.
 
-US 04.03.01
+**US 04.03.01**
 As an owner or experimenter, I want to retrieve and show the profile of a presented username. So that the owner/experimenter can search for other owner/experimenter's profile.
 
 
