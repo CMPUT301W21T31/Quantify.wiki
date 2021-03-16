@@ -2,23 +2,17 @@
 
 **Code: Experiment:** argho, nahin, zshi6
 
-*Code: Questions*
-ferdousa
+**Code: Questions:** ferdousa
 
-*Code: User profile*
-mim, yiheng5
+**Code: User profile** mim, yiheng5
 
-*Code: Searching*
-yiheng5
+**Code: Searching** yiheng5
 
-*UML Modification*
-zshi6, ferdousa
+**UML Modification** zshi6, ferdousa
 
-*UI Design and Implementation*
-mim, yiheng5
+**UI Design and Implementation** mim, yiheng5
 
-*Database and Testing*
-nahin, argho
+**Database and Testing** nahin, argho
 
 
 
