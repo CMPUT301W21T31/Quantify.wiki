@@ -4,3 +4,4 @@
 * [User Storyboard](https://github.com/CMPUT301W21T31/Quantify/wiki/User-Storyboard)
 * [UML Diagram](https://github.com/CMPUT301W21T31/Quantify/wiki/UML-Diagram)
 * [Release Planning](https://github.com/CMPUT301W21T31/Quantify/wiki/Release-Planning)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W21T31/Quantify/wiki/Sprint-Planning-and-Reviews)
