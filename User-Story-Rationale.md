@@ -63,6 +63,10 @@ As an owner or experimenter, I want to edit the contact information in my profil
 **US 04.03.01**
 As an owner or experimenter, I want to retrieve and show the profile of a presented username. So that the owner/experimenter can search for other owner/experimenter's profile.
 
+**US 04.04.01** *new for Part 4*
+
+As an owner or experimenter, I do not want to log into my application using a username and password. So that the owner/experimenter does not need to remember useless username and password.
+
 
 ## **Searching**
 
