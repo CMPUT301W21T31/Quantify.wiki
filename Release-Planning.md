@@ -12,8 +12,7 @@
 
 **UI modification:** mim
 
-![](https://github.com/CMPUT301W21T31/Quantify/blob/main/doc/pics/RP1-1.png)
-![](https://github.com/CMPUT301W21T31/Quantify/blob/main/doc/pics/RP1-2.png)
+All the users story requirements are completed.
 
 
 ## ***Release Planning: Project 3（Due 03.19.2021) - Updated 03.16.2021 (Below)***
